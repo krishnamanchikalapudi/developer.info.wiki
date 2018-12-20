@@ -1,6 +1,6 @@
 
 
-* [Container images] (https://github.com/krishnamanchikalapudi/INFO/wiki/Container-Images)
+* [Container images](https://github.com/krishnamanchikalapudi/INFO/wiki/Container-Images)
 
 * [Cheat Sheets](https://github.com/krishnamanchikalapudi/INFO/wiki/Cheat-Sheet)
 
