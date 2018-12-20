@@ -7,5 +7,3 @@
 * [Training Videos](https://github.com/krishnamanchikalapudi/INFO/wiki/Training-Videos)
 
 * [Examples](https://github.com/krishnamanchikalapudi/INFO/wiki/Examples-Info)
-
-* [Examples](https://github.com/krishnamanchikalapudi/INFO/wiki/Examples-Info)
